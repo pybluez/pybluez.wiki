@@ -1,13 +1,14 @@
 PyBluez is an effort to create python wrappers around system Bluetooth resources to allow Python developers to easily and quickly create Bluetooth applications.
 
 PyBluez works on GNU/Linux and Windows XP (Microsoft and Widcomm Bluetooth stacks). It is freely available under the GNU General Public License.
-Documentation
+
+# Documentation
 
 See the Documentation page.
-Mailing List / Contact
+# Mailing List / Contact
 
 Please use the mailing list at http://groups.google.com/group/pybluez/
-News
+# News
 Jan 19, 2014
 
 Version 0.20 released. No new features, just port to python 3.3.
