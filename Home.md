@@ -46,8 +46,9 @@ Version 0.12 released. This is a bugfix release only, affecting only GNU/Linux. 
 Version 0.11 released. This is a bugfix release only, affecting only MS Windows see the CHANGELOG for more details.
 
 ### Aug 15, 2007
-Version 0.10 released. Big news this time is that I've added support for the Widcomm stack in Windows XP. This is not well tested and very experimental at this point, so bug reports are appreciated. From the CHANGELOG:
-{{{
+Version 0.10 released. Big news this time is that I've added support for the Widcomm stack in Windows XP. This is not well tested and very experimental at this point, so bug reports are appreciated. From the 
+
+CHANGELOG:
     added experimental Broadcom/Widcomm support.  All the basics should be
     supported:
         RFCOMM sockets
@@ -72,7 +73,6 @@ Version 0.10 released. Big news this time is that I've added support for the Wid
            back into listening mode.  The original listening socket essentially
            becomes useless.
         7. SDP search/browse operations on the local host are not yet supported
-}}}
 
 ### Dec 27, 2006
 Version 0.9.2 released. Fixed an endian-error that affects L2CAP sockets on big-endian machines only.
@@ -86,7 +86,7 @@ Version 0.9 released. Bug fixes and minor functionality improvements. See the CH
 ### July 31, 2006
 Version 0.8 released. Bug fix for Linux and minor functionality improvements for Windows XP. See the CHANGELOG for details.
 
-### May 13, 2006 ===
+### May 13, 2006
 Version 0.7.1 released. Bug fixes and minor functionality improvements for Windows XP. See the CHANGELOG for more details. Code examples and documentation on this website should be up to date now.
 
 ### May 5, 2006
