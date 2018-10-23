@@ -10,4 +10,6 @@ The following commands _should_ install pybluez (and pybluezble) on a Raspberry 
     
     sudo python3 -m pip install pybluez pybluez\[ble\]
 
-The `sed -ie 's/boost_python-py34/boost_python-py35/' setup.py` line replaces `boost_python` 3.4 with `boost_python` 3.5. You may want to look in `/usr/lib/arm-linux-gnueabihf/` (simply do a `ls /usr/lib/arm-linux-gnueabihf/`) if you need the line to read `sed -ie 's/boost_python-py34/boost_python-py36/' setup.py` for `boost_python` 3.6 or later versions. 
+The `sed -ie 's/boost_python-py34/boost_python-py35/' setup.py` line replaces `boost_python` 3.4 with `boost_python` 3.5. 
+
+You may want to look in `/usr/lib/arm-linux-gnueabihf/` (simply do a `ls /usr/lib/arm-linux-gnueabihf/`) to check if 3.5 is the correct version for you. You may then have to change the line to read `sed -ie 's/boost_python-py34/boost_python-py36/' setup.py` for `boost_python` 3.6 or any other version. 
