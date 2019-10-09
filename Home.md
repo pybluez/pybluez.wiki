@@ -4,7 +4,7 @@
 
 ## Documentation
 
-See the [Documentation](http://htmlpreview.github.com/?https://github.com/karulis/pybluez/blob/master/docs/index.html) page.
+See the [Documentation](https://pybluez.readthedocs.io/en/latest/) page.
 
 ## Mailing List / Contact
 
